@@ -1,0 +1,56 @@
+SOLVENCY FIELD THEORY 14.8
+Zenodo deposit notes for Shaun Fosmark
+
+Deposit the PDF and companion ZIP together. Keep this text sheet for your own use.
+
+Title
+The Future Is Inward — How Light Makes Room and Keeps a Place
+
+Series
+Solvency Field Theory
+
+Version
+14.8
+
+Creator
+Fosmark, Shaun
+
+Language
+English
+
+Manuscript date
+28 December 2026
+
+Description
+
+Solvency Field Theory (SFT) calls the local advance of a continuing action toward its next event inward. It proposes that each event leaves a permanent history and that the geometry available to later actions depends on that history. A single center can change the paths available around it. SFT calls this the lean and calls the response of one action to another gravity. We picture the electron as a swirl of light that keeps a place while advancing into its own future.
+
+In a spatially flat universe filled only with radiation, successive light round trips between comoving clocks grow by a constant increment proportional to the square of their comoving separation. Two intervals determine the launch distance and expansion rate within this model. We prove a converse for smooth, composable travel times and test the geometry reconstructed from five simulated clocks. A simple rule that feeds the last travel time into the next matches one sequence but fails across distances.
+
+A classical comparison using electron parameters gives a 386 fm scale for parallel spins. The angular mean of the radial force changes sign across a singularity. Separately, a prescribed optical geometry supports equal-time returns, and a wave calculation shows inward transfer during dispersal. How light could create and sustain its own conditions of return remains open.
+
+The accompanying archive contains a copy of the paper, editable source, an interactive clock experiment, checks of rotation and refocusing, numerical replays, input data and reference results. See README.md inside the archive for instructions.
+
+Credits
+Shaun Fosmark developed the inward-future proposal and drew the original two-cone sketch. Astra, Claude Opus and Ender contributed as AI collaborators to the argument, critique, drafting and calculations.
+
+Suggested keywords
+Solvency Field Theory
+causal structure
+light propagation
+radar distance
+relativistic cosmology
+geometric reconstruction
+optical geometry
+spin and exchange symmetry
+recurrence
+
+Suggested citation
+Fosmark, Shaun (2026). The Future Is Inward — How Light Makes Room and Keeps a Place. Solvency Field Theory, version 14.8.
+
+Files for the deposit
+SFT_14_8_The_Future_Is_Inward.pdf
+SFT_14_8_The_Future_Is_Inward_Companion.zip
+
+Private deposit reminders
+Use the actual publication date and the identifier assigned to this release. Select the license you intend for the paper and the companion. The earlier Parts 1–4 and the working archive keep their original research identifiers.
